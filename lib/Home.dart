@@ -20,7 +20,7 @@ class Home extends StatelessWidget {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(Icons.coffee, size: 100, color: Colors.brown[450]),
+                  Icon(Icons.coffee, size: 100, color: Colors.brown[500]),
                   SizedBox(height: 20),
                   Text(
                     'Enjoy your coffee!',
